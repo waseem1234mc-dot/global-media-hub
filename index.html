@@ -1,58 +1,102 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Global Media Hub</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Media Hub</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header>
+    <h2>GLOBAL MEDIA HUB</h2>
+    <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">Menu</button>
+    <nav class="nav-links" data-nav-menu>
+      <a href="#top">Home</a>
+      <a href="#latest">Categories</a>
+      <a href="#ai">AI Tools</a>
+      <a href="#footer-links">Pages</a>
+    </nav>
+    <label for="language-select">Language</label>
+    <select id="language-select" data-language-select>
+      <option value="en">English</option>
+      <option value="ur">Urdu</option>
+      <option value="hi">Hindi</option>
+      <option value="ar">Arabic</option>
+      <option value="es">Spanish</option>
+    </select>
+  </header>
 
-<header>
-  <h2>GLOBAL MEDIA HUB</h2>
-  <nav>
-    <a href="#">Home</a>
-    <a href="#movies">Movies</a>
-    <a href="#news">World News</a>
-    <a href="#tech">Technology</a>
-    <a href="#ai">AI Tools</a>
-  </nav>
-</header>
+  <section class="hero" id="top">
+    <h1>Welcome to Global Media Hub</h1>
+    <p>Your world of Movies, News and Technology.</p>
+    <a href="#latest" class="btn">Explore Latest News</a>
+    <p id="translation-status"></p>
+  </section>
 
-<section class="hero">
-  <h1>Welcome to Global Media Hub</h1>
-  <p>Your world of Movies, News and Technology.</p>
-  <a href="#latest" class="btn">Explore Latest News</a>
-</section>
+  <main id="latest">
+    <h2>Latest Stories</h2>
 
-<main id="latest">
-  <h2>Latest Stories</h2>
-  <div class="cards">
-    <article id="movies">
-      <h3>🎬 Movies</h3>
-      <p>Hollywood and Bollywood updates.</p>
-    </article>
-    <article id="news">
-      <h3>🌍 World News</h3>
-      <p>Latest international news and updates.</p>
-    </article>
-    <article id="tech">
-      <h3>💻 Technology</h3>
-      <p>AI, smartphones and new technology.</p>
-    </article>
-  </div>
-</main>
+    <input type="search" id="search-input" data-search-input placeholder="Search news, movies, tech...">
 
-<section id="ai">
-  <h2>AI Writing Studio</h2>
-  <p>AI Rewriter and All Language Translator coming soon.</p>
-</section>
+    <div class="category-filters">
+      <button type="button" class="category-btn active" data-category-btn data-category="all">All</button>
+      <button type="button" class="category-btn" data-category-btn data-category="movies">Movies</button>
+      <button type="button" class="category-btn" data-category-btn data-category="hollywood">Hollywood News</button>
+      <button type="button" class="category-btn" data-category-btn data-category="bollywood">Bollywood News</button>
+      <button type="button" class="category-btn" data-category-btn data-category="world-news">World News</button>
+      <button type="button" class="category-btn" data-category-btn data-category="technology">Technology</button>
+      <button type="button" class="category-btn" data-category-btn data-category="ai-news">AI News</button>
+      <button type="button" class="category-btn" data-category-btn data-category="entertainment">Entertainment</button>
+    </div>
 
-<footer>
-  <p>© 2026 Global Media Hub</p>
-</footer>
+    <div class="cards">
+      <article id="movies" class="article-card" data-article-card data-category="movies">
+        <h3>Movies</h3>
+        <p>Hollywood and Bollywood updates.</p>
+      </article>
+      <article id="hollywood" class="article-card" data-article-card data-category="hollywood">
+        <h3>Hollywood News</h3>
+        <p>Box office reports, castings, and trailers.</p>
+      </article>
+      <article id="bollywood" class="article-card" data-article-card data-category="bollywood">
+        <h3>Bollywood News</h3>
+        <p>Hindi cinema releases and industry stories.</p>
+      </article>
+      <article id="news" class="article-card" data-article-card data-category="world-news">
+        <h3>World News</h3>
+        <p>Latest international news and updates.</p>
+      </article>
+      <article id="tech" class="article-card" data-article-card data-category="technology">
+        <h3>Technology</h3>
+        <p>AI, smartphones and new technology.</p>
+      </article>
+      <article id="ai-news" class="article-card" data-article-card data-category="ai-news">
+        <h3>AI News</h3>
+        <p>Model releases, tools, and research summaries.</p>
+      </article>
+      <article id="entertainment" class="article-card" data-article-card data-category="entertainment">
+        <h3>Entertainment</h3>
+        <p>TV shows, music, and pop culture coverage.</p>
+      </article>
+    </div>
+  </main>
 
-<script src="script.js"></script>
+  <section id="ai">
+    <h2>AI Writing Studio</h2>
+    <p>AI Rewriter and All Language Translator coming soon.</p>
+  </section>
+
+  <footer id="footer-links">
+    <p>&copy; 2026 Global Media Hub</p>
+    <nav aria-label="Footer links">
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="terms.html">Terms and Conditions</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
